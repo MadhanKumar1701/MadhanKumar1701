@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Madhan Kumar — Aspiring Java Full Stack Developer</title>
+  <desc id="heroDesc">A midnight-blue banner with a technical grid, faint circuit traces, restrained orbital rings and the name Madhan Kumar, Oracle Certified Java SE 17 Developer.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081321">
+        <animate attributeName="stop-color" values="#081321;#0D1117;#10243C;#081321" dur="20s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.55" stop-color="#0D1117">
+        <animate attributeName="stop-color" values="#0D1117;#142B45;#0D1117;#0A1626" dur="20s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#142B45">
+        <animate attributeName="stop-color" values="#142B45;#0E2036;#142B45;#0D1117" dur="20s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <radialGradient id="aura" cx="0.72" cy="0.38" r="0.62">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.22"/>
+      <stop offset="0.55" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#081321" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="topGlow" cx="0.12" cy="0" r="0.7">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#93C5FD" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#93C5FD" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#93C5FD" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="0.7" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="fadeRight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="0.75" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <linearGradient id="fadeUp" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#2A4A6B" stroke-width="1" stroke-opacity="0.35"/>
+    </pattern>
+
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#38BDF8" fill-opacity="0.16"/>
+    </pattern>
+
+    <mask id="gridMask">
+      <rect width="1200" height="340" fill="url(#fadeRight)"/>
+    </mask>
+
+    <mask id="edgeFade">
+      <rect width="1200" height="340" fill="url(#fadeUp)"/>
+    </mask>
+
+    <filter id="softGlow" x="-60%" y="-200%" width="220%" height="500%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="textLift" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="2" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Base -->
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#aura)"/>
+  <rect width="1200" height="340" fill="url(#topGlow)"/>
+
+  <!-- Technical grid -->
+  <g mask="url(#gridMask)">
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <rect width="1200" height="340" fill="url(#dots)"/>
+  </g>
+
+  <!-- Restrained orbital geometry -->
+  <g opacity="0.55">
+    <g>
+      <ellipse cx="968" cy="168" rx="156" ry="58" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+      <animateTransform attributeName="transform" type="rotate" values="0 968 168;360 968 168" dur="72s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <ellipse cx="968" cy="168" rx="104" ry="104" fill="none" stroke="#3B82F6" stroke-opacity="0.18" stroke-width="1"/>
+      <circle cx="968" cy="64" r="2.6" fill="#93C5FD" fill-opacity="0.9"/>
+      <animateTransform attributeName="transform" type="rotate" values="360 968 168;0 968 168" dur="48s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <ellipse cx="968" cy="168" rx="196" ry="86" fill="none" stroke="#38BDF8" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="2 8"/>
+      <animateTransform attributeName="transform" type="rotate" values="0 968 168;360 968 168" dur="110s" repeatCount="indefinite"/>
+    </g>
+    <circle cx="968" cy="168" r="3" fill="#38BDF8" fill-opacity="0.85"/>
+  </g>
+
+  <!-- Orbiting light -->
+  <g opacity="0.8">
+    <circle r="2.4" fill="#38BDF8">
+      <animateMotion dur="18s" repeatCount="indefinite" path="M812,168 a156,58 0 1,0 312,0 a156,58 0 1,0 -312,0"/>
+    </circle>
+    <circle r="1.8" fill="#93C5FD" opacity="0.7">
+      <animateMotion dur="26s" repeatCount="indefinite" path="M772,168 a196,86 0 1,0 392,0 a196,86 0 1,0 -392,0"/>
+    </circle>
+  </g>
+
+  <!-- Circuit traces (static base + travelling light) -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M700 330 H 900 L 942 288 H 1156" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1.2"/>
+    <path d="M700 330 H 900 L 942 288 H 1156" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.2" stroke-dasharray="46 940">
+      <animate attributeName="stroke-dashoffset" values="986;0" dur="9s" repeatCount="indefinite"/>
+    </path>
+    <path d="M760 36 H 972 L 1014 78 H 1178" stroke="#3B82F6" stroke-opacity="0.14" stroke-width="1.2"/>
+    <path d="M760 36 H 972 L 1014 78 H 1178" stroke="#93C5FD" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="34 900">
+      <animate attributeName="stroke-dashoffset" values="934;0" dur="12s" repeatCount="indefinite"/>
+    </path>
+    <path d="M32 322 H 138 L 168 292 H 240" stroke="#3B82F6" stroke-opacity="0.18" stroke-width="1.2"/>
+    <path d="M32 322 H 138 L 168 292 H 240" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="26 700">
+      <animate attributeName="stroke-dashoffset" values="726;0" dur="14s" repeatCount="indefinite"/>
+    </path>
+    <g stroke="#38BDF8" stroke-opacity="0.55">
+      <circle cx="942" cy="288" r="2" fill="#38BDF8" fill-opacity="0.5" stroke="none"/>
+      <circle cx="168" cy="292" r="1.8" fill="#3B82F6" fill-opacity="0.55" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- Light sweep -->
+  <g opacity="0.55" transform="skewX(-14)">
+    <rect x="0" y="0" width="300" height="340" fill="url(#sheen)">
+      <animateTransform attributeName="transform" type="translate" values="-400 0;1500 0" dur="11s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Identity -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <g filter="url(#textLift)">
+      <text x="64" y="96" font-size="12.5" letter-spacing="3.4" fill="#94A3B8" font-weight="600">B.TECH INFORMATION TECHNOLOGY &#183; CHENNAI, INDIA</text>
+      <rect x="64" y="106" width="34" height="2" fill="#38BDF8" fill-opacity="0.7"/>
+
+      <text x="62" y="166" font-size="58" letter-spacing="6" fill="#F1F5F9" font-weight="700">MADHAN KUMAR</text>
+      <text x="64" y="208" font-size="21" letter-spacing="0.6" fill="#93C5FD" font-weight="500">Aspiring Java Full Stack Developer</text>
+      <text x="64" y="240" font-size="14" letter-spacing="1.4" fill="#94A3B8">Oracle Certified Java SE 17 Developer</text>
+    </g>
+
+    <!-- Animated glowing underline -->
+    <g filter="url(#softGlow)">
+      <rect x="64" y="262" width="0" height="2.6" fill="url(#rule)" rx="1.3">
+        <animate attributeName="width" values="0;286;286" keyTimes="0;0.35;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <rect x="64" y="262" width="286" height="2.6" fill="#38BDF8" fill-opacity="0.10" rx="1.3"/>
+  </g>
+
+  <!-- Depth framing -->
+  <rect x="0.5" y="0.5" width="1199" height="339" fill="none" stroke="#38BDF8" stroke-opacity="0.16"/>
+  <rect width="1200" height="340" fill="url(#topGlow)" opacity="0.5"/>
+</svg>
