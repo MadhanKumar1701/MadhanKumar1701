@@ -47,13 +47,53 @@ I am a B.Tech Information Technology student graduating in 2027, with an interes
 
 ## Featured Projects
 
-### Travigo — Travel Request Management Platform
+### Travigo — Travel Package Marketplace
 
-A web application that connects travelers with travel agencies. Travelers submit their travel requirements, and agencies respond with package quotations, giving travelers a single place to compare options.
+A full-stack web application connecting travelers with travel agencies. Travelers submit requirements, compare package quotations and select suitable travel packages.
 
-### ServiceHub — Local Workforce Discovery & Quotation Marketplace
+<p>
+  <img src="https://img.shields.io/badge/Java_17-142B45?style=flat-square&labelColor=081321&logo=openjdk&logoColor=93C5FD" alt="Java 17"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-142B45?style=flat-square&labelColor=081321&logo=springboot&logoColor=93C5FD" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/HTML5-142B45?style=flat-square&labelColor=081321&logo=html5&logoColor=93C5FD" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-142B45?style=flat-square&labelColor=081321&logo=css3&logoColor=93C5FD" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-142B45?style=flat-square&labelColor=081321&logo=javascript&logoColor=93C5FD" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/MySQL-142B45?style=flat-square&labelColor=081321&logo=mysql&logoColor=93C5FD" alt="MySQL"/>
+</p>
 
-A web application that connects customers with local service providers. Customers post service requirements and receive quotations from providers, making it simpler to find and compare local help.
+<p>
+  <a href="https://github.com/MadhanKumar1701/Travigo">
+    <img src="https://img.shields.io/badge/GitHub-Travigo-142B45?style=flat-square&labelColor=081321&logo=github&logoColor=93C5FD" alt="Travigo repository on GitHub"/>
+  </a>
+  &nbsp;
+  <a href="https://travigo-c3qa.onrender.com/">
+    <img src="https://img.shields.io/badge/Live_Demo-38BDF8?style=flat-square&labelColor=081321&logo=render&logoColor=93C5FD" alt="Travigo live demo"/>
+  </a>
+</p>
+
+### ServiceHub — Local Service Booking Platform
+
+A full-stack web application connecting customers with local service professionals through location-based matching, quotations, service bookings and reviews.
+
+<p>
+  <img src="https://img.shields.io/badge/Java_25-142B45?style=flat-square&labelColor=081321&logo=openjdk&logoColor=93C5FD" alt="Java 25"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-142B45?style=flat-square&labelColor=081321&logo=springboot&logoColor=93C5FD" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/React.js-142B45?style=flat-square&labelColor=081321&logo=react&logoColor=93C5FD" alt="React.js"/>
+  <img src="https://img.shields.io/badge/JavaScript-142B45?style=flat-square&labelColor=081321&logo=javascript&logoColor=93C5FD" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/MySQL-142B45?style=flat-square&labelColor=081321&logo=mysql&logoColor=93C5FD" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/REST_APIs-142B45?style=flat-square&labelColor=081321&logoColor=93C5FD" alt="REST APIs"/>
+</p>
+
+<p>
+  <a href="https://github.com/MadhanKumar1701/ServiceHub">
+    <img src="https://img.shields.io/badge/GitHub-ServiceHub-142B45?style=flat-square&labelColor=081321&logo=github&logoColor=93C5FD" alt="ServiceHub repository on GitHub"/>
+  </a>
+  &nbsp;
+  <a href="https://servicehub-5azj.onrender.com/">
+    <img src="https://img.shields.io/badge/Live_Demo-38BDF8?style=flat-square&labelColor=081321&logo=render&logoColor=93C5FD" alt="ServiceHub live demo"/>
+  </a>
+</p>
+
+> **Note:** Both demos are hosted on a free tier — the first visit after a period of inactivity may take a moment to load.
 
 ### Selected Repositories
 
